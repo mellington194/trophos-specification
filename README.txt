@@ -1,3 +1,12 @@
+Trophos (formerly LACP)
+======================
+
+Current naming and citation: README.md. Compatibility details: NAMING.md.
+The v3.2 documentation update, dated 27 November 2026, changes the name only.
+The historical bundle notes below retain their original terminology.
+They are archival preparation notes, not a record of a new Zenodo upload.
+The PDF mentioned below is not included in this repository.
+
 LACP Defensive Publication Bundle
 ================================
 

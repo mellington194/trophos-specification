@@ -1,3 +1,7 @@
+> **Current name: Trophos (formerly LACP).** Naming notice added 27 November 2026.
+> The historical disclosure below retains its original title, dates and terminology.
+> Protocol fields and requirements are unchanged. See [Naming and compatibility](NAMING.md).
+
 # Method and System for Secure Multi-Agent Communication and Consensus (LACP)
 
 ## Defensive Publication
